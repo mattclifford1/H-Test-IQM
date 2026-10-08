@@ -104,7 +104,7 @@ ahead of the noise group. This extends the scalar pattern above to the 64-D code
 the groups are within 10 points, or noise is ahead.
 
 **P2 — the random encoder is not a strong detector.** The natural group is ahead of the
-random group. I expect this less confidently than P1: `~/projects/percept_reduce` found
+random group. I expect this less confidently than P1: `~/Repos/percept-reduce/percept_reduce` found
 untrained encoders account for most of a downstream probe's accuracy, and a random
 convolutional projection is a known-reasonable featuriser.
 

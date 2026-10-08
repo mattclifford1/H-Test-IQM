@@ -28,7 +28,7 @@ checking that a newly added class actually adds density.
 | [h_test_IQM/pipeline/README.md](h_test_IQM/pipeline/README.md) | The original pipeline design notes. |
 | [h_test_IQM/models/README.md](h_test_IQM/models/README.md) | Which autoencoder checkpoint is which. |
 
-Paper drafts are in `~/Repos/Overleaf/percept-reduce/` — three separate Overleaf git projects.
+Paper drafts are in `~/Repos/percept-reduce/papers/` — three separate Overleaf git projects.
 **`Perceptual-Tests-Densities` (2025-01-13) is the current one.**
 
 ## Setting up
@@ -170,12 +170,12 @@ subclass `generic_loader`.
 
 ## Related
 
-- **`~/projects/percept_reduce`** — sibling project by the same author on whether training an
+- **`~/Repos/percept-reduce/percept_reduce`** — sibling project by the same author on whether training an
   autoencoder with a perceptual loss makes its latent space more useful downstream. Shares the
   compressive-AE lineage and the Overleaf parent directory; the codebases are independent. Its
   finding that noise-trained encoders recover ~91% of MSE performance is directly relevant here
   (`FINDINGS.md` §7).
-- **`~/projects/H-Test-IQM-bug-fix`** — **deleted (2026-08-06); nothing was lost.** It was a stale
+- **`~/Repos/percept-reduce/H-Test-IQM-bug-fix`** — **deleted (2026-08-06); nothing was lost.** It was a stale
   duplicate clone of this repo: the same GitHub remote checked out at a detached `24fb5cc`
   (2024-09-20), an ancestor of `main`. Every file in it was either identical to, or an older
   version of, a file here — its `noise_sphere.py` became `distortions/additive_noise.py`, its

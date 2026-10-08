@@ -16,7 +16,7 @@ natural-image statistics, and that this is why its code occupancy is perceptuall
 the noise-trained encoders discriminate just as well, that premise is wrong -- the statistic
 would be measuring something about the architecture and the quantiser, not about natural images.
 
-That is not an idle worry: the sibling project ~/projects/percept_reduce found uniform-trained
+That is not an idle worry: the sibling project ~/Repos/percept-reduce/percept_reduce found uniform-trained
 encoders recovering ~91% of MSE-trained performance on a downstream probe.
 
 Output: results/exp6_checkpoints.csv -- one row per (comparison, checkpoint).

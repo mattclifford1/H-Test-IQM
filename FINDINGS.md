@@ -1092,7 +1092,7 @@ The §2b suite answered questions 1 and 6 of the previous list. What it forces i
 
 ## 6. The three Overleaf drafts
 
-In `~/Repos/Overleaf/percept-reduce/`. All three are separate Overleaf git projects.
+In `~/Repos/percept-reduce/papers/`. All three are separate Overleaf git projects.
 
 | draft | last commit | what it is |
 |---|---|---|
@@ -1107,7 +1107,7 @@ controls (§5.1.4), and the corrected figures (§3.1–3.2).
 Neither `main.tex` has a bibliography — "cite Alex", "cite ?Branco?" are still inline
 placeholders. The autoencoder is Alex Hepburn's; the reference needs chasing before submission.
 
-## 7. Relationship to `~/projects/percept_reduce`
+## 7. Relationship to `~/Repos/percept-reduce/percept_reduce`
 
 A separate, independently useful codebase by the same author, sharing this project's Overleaf
 parent directory and the same compressive-AE lineage. It asks whether training an autoencoder

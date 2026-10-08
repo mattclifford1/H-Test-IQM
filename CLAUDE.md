@@ -111,7 +111,7 @@ The difference-in-difference line does not separate and the newest Overleaf draf
 The pipeline itself is sound — calibrated, 4.1–5.1% false positives against a nominal 5% at 1000
 repeats per cell. See §5.1 for what the results now force.
 
-The drafts live in `~/Repos/Overleaf/percept-reduce/` — three separate Overleaf git repos.
+The drafts live in `~/Repos/percept-reduce/papers/` — three separate Overleaf git repos.
 **`Perceptual-Tests-Densities` (2025-01-13) is the current one**; the other two are superseded or
 brainstorm.
 
