@@ -160,8 +160,7 @@ Dependency versions are **pinned** in `pyproject.toml` to what produced `results
 from the `cu121` wheel index declared there, not PyPI — that is what makes `uv sync` give a GPU
 build. Setup from scratch is in `README.md`.
 
-The old conda envs (`h_data`, `h_dev`) still exist on this machine and still work, but are no
-longer the supported path — prefer `.venv`. Anything quoting `~/anaconda3/envs/h_data/bin/python`
+The old conda envs (`h_data`, `h_dev`) have been deleted; use `.venv`. Anything quoting `~/anaconda3/envs/h_data/bin/python`
 (e.g. `FINDINGS.md` §0) is describing how a number was originally computed, not how to run today.
 
 Datasets self-download on first use into `h_test_IQM/datasets/<NAME>/raw_data/` (gitignored).
