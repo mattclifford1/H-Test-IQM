@@ -91,8 +91,7 @@ noise_autoencoders/        the AE training code as received, kept for reference.
 
 ## Current state
 
-Last commit is `d5afa8d`; the August 2026 work on top of it is **uncommitted**. The project was
-dormant from 2024-12-13 until then.
+The project was dormant from 2024-12-13 until August 2026. The work since then is committed.
 
 The original claim was that four density comparisons produce the expected ordering
 (control 0.009 < ImageNet 0.043 < one-class 0.136 < uniform noise 4.71), and that is the short
